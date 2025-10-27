@@ -1,0 +1,5 @@
+This is a simple text file.
+It contains several lines of text.
+Python will read and process it.
+We will count all the words.
+And convert everything to uppercase!
